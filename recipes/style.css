@@ -1,0 +1,151 @@
+.header {
+    background-color:rgb(238, 238, 238);
+    display: flex;
+    align-items: center;
+    font-weight: 900;
+    font-size: 35px;
+    height: 72px;
+    color: gray;
+    padding: 0 16px;
+    justify-content: center;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0px;
+    background-color: wheat;
+}
+
+.sidebar {
+    width: 300px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    background: burlywood;
+    padding: 16px;
+    padding-bottom: 1825px;
+}
+
+.image {
+    scroll-padding-block-start: 15px;
+}
+
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+li {
+    margin-bottom: 16px;
+    display: list-item;
+    unicode-bidi: isolate;
+}
+
+ol {
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+}
+
+a {
+    color: darkblue;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+.footer {
+    height: 72px;
+    color: gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(238, 238, 238);
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1;
+    padding: 16px;
+}
+
+
+.container {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 16px;
+}
+
+.text p {
+    max-width: 500px;
+    margin-bottom: 10px;
+}
+
+.body {
+    display: flex;
+    align-items: flex-start;
+}
+
+.one {
+    text-align: center;
+    font-weight: 900;
+    font-size: 25px;
+}
+
+.procedure {
+    background: white;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 16px;
+}
+
+.ingredients-container {
+    display: flex;
+    justify-content: space-between; 
+    width: 100%;
+}
+
+.Chicken {
+    flex: 1;
+    margin-right: 40px;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 400px;
+}
+
+.seasoning {
+    flex: 1;
+    max-width: 400px;
+}
+
+#ingredients {
+    font-weight: 900;
+}
+
+.directions {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+}
+
+.Last-step {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 20px;
+    border-radius: 16px;
+}
+
+
+
+
+
